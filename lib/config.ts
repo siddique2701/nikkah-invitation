@@ -11,7 +11,7 @@ export const event = {
     parent: "Son of Mr. M SHEIK ABDULLAH",
   },
   bride: {
-    name: "A ROSENA",
+    name: "A ROSLINA",
     // credentials: ",
     parent: "Daughter of Mr. ASRAR AHAMED",
   },
