@@ -6,27 +6,27 @@
 
 export const event = {
   groom: {
-    name: "S MOHAMED THAHA",
-    credentials: "BBA (Camp Dubai)",
-    parent: "Son of Mr. M SHEIK ABDULLAH",
+    name: "ANSARDEEN",
+    credentials: "",
+    parent: "",
   },
   bride: {
-    name: "A ROSLINA",
-    // credentials: ",
-    parent: "Daughter of Mr. ASRAR AHAMED",
+    name: "RAFIKUNISHA",
+    credentials:"",
+    parent: "",
   },
   nikah: {
     // ISO datetime — used to drive the live countdown
-    datetime: "2026-09-07T11:00:00+05:30",
-    displayDate: "07 September 2026",
+    datetime: "2026-10-26T11:00:00+05:30",
+    displayDate: "26 October 2026",
     displayTime: "11:00 AM",
   },
   venue: {
-    name: "MOHAIDEEN JUMU'A MOSQUE",
-    addressLines: ["MALLIPATTINAM", "THANJAVUR DISTRICT"],
+    name: "SELVA MAHAL , PATTUKOTTAI",
+    addressLines: ["PATTUKOTTAI", "THANJAVUR DISTRICT"],
     // mapQuery: "https://www.google.com/maps?q=10.2813234,79.31654",
     // mapQuery: "Masjid, Mallipattinam, Thanjavur District",
-    mapQuery: "Masjid, Mallipattinam",
+    mapQuery: "Selva mahal, pattukottai",
     // Replace with a real static map / embed URL at build time
     mapEmbedSrc:
       // "https://www.google.com/maps/embed/v1/place?key=YOUR_GOOGLE_MAPS_KEY&q=Venue+Name",
